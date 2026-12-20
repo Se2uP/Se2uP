@@ -2,7 +2,7 @@
 - 👀 I’m interested in dev
 - 🌱 I’m currently learning C# and Python
 - 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me - @se2up and alex.leeesnikov@gmail.com
+- 📫 How to reach me - se2upwork@gmail.com
 
 <!---
 Se2uP/Se2uP is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
